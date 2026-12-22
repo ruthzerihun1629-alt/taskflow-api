@@ -1,0 +1,11 @@
+{
+  "name": "taskflow-api",
+  "version": "1.0.0",
+  "description": "A beginner-friendly TaskFlow REST API built with raw Node.js",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  }
+}
